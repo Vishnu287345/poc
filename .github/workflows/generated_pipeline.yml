@@ -1,0 +1,5 @@
+### 2. Markdown or Documentation Files
+
+If you're seeing this error in a Markdown file or documentation, it might be related to a feature that requires a GitHub link or similar to be defined. Check if there's a configuration file or a frontmatter in your Markdown file where you can define `github`.
+
+For example, in some documentation generators like Jekyll or Docusaurus, you might have a configuration (`_config.yml` or `docusaurus.config.js`) where you need to define such links:

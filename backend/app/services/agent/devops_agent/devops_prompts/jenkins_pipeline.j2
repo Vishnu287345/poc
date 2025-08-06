@@ -1,0 +1,25 @@
+I have a set of Jenkins shared library functions written in Groovy. I want to convert them into a GitHub Composite Action using a single action.yml file.
+
+Please convert the Groovy functions below into a GitHub Composite Action that:
+
+1. Uses runs: using: 'composite',
+
+2. Embeds all logic directly in run: blocks (no external .sh or .py files).
+
+3. Uses Bash scripting inside the run: blocks.
+
+4. Replaces Jenkins-specific concepts (e.g., currentBuild, User.get(), hudson.model.*) with
+
+5. GitHub-compatible equivalents such as github.actor, git log, or GitHub environment variables.
+
+6. Implements retry logic for API calls with a maximum number of attempts and delay between retries.
+
+7. Uses GITHUB OUTPUT to export outputs from steps.
+
+8. Adds inline comments for any Jenkins-specific ific functionality that cannot be directly ported to GitHub Actions.
+
+9. Ensures proper quoting, escaping, and formatting for YAML and Bash compatibility.
+
+
+Jenkins Pipeline Script:
+{{ infra_description }}
